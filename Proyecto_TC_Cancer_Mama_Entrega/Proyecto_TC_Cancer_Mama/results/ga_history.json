@@ -1,0 +1,42 @@
+[
+  {
+    "generation": 1,
+    "best_fitness": 0.961069049279791,
+    "selected_features": 16
+  },
+  {
+    "generation": 2,
+    "best_fitness": 0.9664345788908449,
+    "selected_features": 16
+  },
+  {
+    "generation": 3,
+    "best_fitness": 0.9664345788908449,
+    "selected_features": 16
+  },
+  {
+    "generation": 4,
+    "best_fitness": 0.9667647501688422,
+    "selected_features": 15
+  },
+  {
+    "generation": 5,
+    "best_fitness": 0.9692422060462982,
+    "selected_features": 16
+  },
+  {
+    "generation": 6,
+    "best_fitness": 0.9693755393796315,
+    "selected_features": 14
+  },
+  {
+    "generation": 7,
+    "best_fitness": 0.9693755393796315,
+    "selected_features": 14
+  },
+  {
+    "generation": 8,
+    "best_fitness": 0.9753763141974386,
+    "selected_features": 15
+  }
+]

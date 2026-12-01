@@ -1,0 +1,16 @@
+feature
+mean radius
+mean area
+mean smoothness
+mean concavity
+perimeter error
+area error
+smoothness error
+compactness error
+concavity error
+concave points error
+symmetry error
+fractal dimension error
+worst texture
+worst smoothness
+worst concave points
